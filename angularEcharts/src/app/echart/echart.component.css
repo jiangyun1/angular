@@ -1,0 +1,51 @@
+.box {
+    text-align: center;
+}
+
+.time {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#figure {
+    display: flex;
+    height: 400px;
+    line-height: 400px;
+    justify-content: space-around;
+}
+
+#figure1 {
+    /* flex: 1; */
+    /* height: 400px; */
+    width: 700px;
+    height: 350px;
+    /* border: 1px solid #ccc; */
+    background: #ccc;
+    align-self: flex-start;
+}
+
+#figure2 {
+    /* flex: 1; */
+    /* line-height: 400px; */
+    width: 100%;
+    height: 60vh;
+    /* border: 1px solid #ccc; */
+}
+
+#line {
+    height: 350px;
+    background: #ccc;
+    width: 1450px;
+    margin: 0 auto;
+}
+table, th , td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+ }
+ table {
+    background-color: grey;
+ }
+ h1{
+     color:green;
+ }
